@@ -181,19 +181,22 @@ Collaborative academic work focused on applying core software engineering concep
 
 <div align="center">
 
-**AWS**
-> *<img width="938" height="727" alt="image" src="https://github.com/user-attachments/assets/d44dda3b-d253-4a2a-955c-57d4017ed8c8" />*
-> *<img width="862" height="667" alt="image" src="https://github.com/user-attachments/assets/0cf0faf6-d2f7-43db-8c64-87bb754e53b2" />*
+**AWS Global Certification**
+> *<img width="950" height="732" alt="Screenshot 2026-10-26 160540" src="https://github.com/user-attachments/assets/3127c5d4-a1eb-4f31-af3f-84dea2daf673" />
 
 
 **NPTEL**
 > *<img width="1062" height="761" alt="image" src="https://github.com/user-attachments/assets/6ee9aeac-799d-4590-9005-9d626cd8873e" />
 *
 
+**AWS**
+> *<img width="938" height="727" alt="image" src="https://github.com/user-attachments/assets/d44dda3b-d253-4a2a-955c-57d4017ed8c8" />*
+> *<img width="862" height="667" alt="image" src="https://github.com/user-attachments/assets/0cf0faf6-d2f7-43db-8c64-87bb754e53b2" />*
+
+ 
 **Cisco**
 > *<img width="1065" height="721" alt="image" src="https://github.com/user-attachments/assets/7f80a6e6-6d51-438d-91cd-1832bad80d15" />*
 > *<img width="952" height="638" alt="image" src="https://github.com/user-attachments/assets/d1afdb5f-9669-4e17-89d6-8ddf9b9b506d" />*
-
 
 </div>
 
